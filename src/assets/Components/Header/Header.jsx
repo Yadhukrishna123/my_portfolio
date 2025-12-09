@@ -56,7 +56,7 @@ const Header = () => {
                         <a href="#services" onClick={closeMobileMenu} className="text-gray-700 font-medium hover:text-emerald-500 transition py-2">Services</a>
                         <a href="#portfolio" onClick={closeMobileMenu} className="text-gray-700 font-medium hover:text-emerald-500 transition py-2">Work</a>
                         <a href="#contact" onClick={closeMobileMenu} className="text-gray-700 font-medium hover:text-emerald-500 transition py-2">Contact</a>
-                        <button className="flex items-center justify-center gap-2 border-2 border-emerald-400 text-emerald-500 px-6 py-2 rounded-full font-semibold hover:bg-emerald-400 hover:text-white transition mt-2">
+                        <button className="flex items-center justify-center gap-2 border-2 border-emerald-400 text-emerald-500 px-6 py-2 rounded-full font-semibold hover:bg-emerald-400 hover:text-white transition mt-2"  onClick={handleWhatsapp}>
                             <IoChatbubbleEllipsesOutline className="text-lg" />
                             LET'S TALK
                         </button>
