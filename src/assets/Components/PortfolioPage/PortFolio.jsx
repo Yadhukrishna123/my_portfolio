@@ -32,7 +32,7 @@ const PortFolio = () => {
           {/* Header */}
           <div className="text-center mb-16">
             <h1 className="text-5xl md:text-6xl font-bold text-emerald-500 mb-4">
-              Portfolio
+              Work
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl mx-auto">
               Explore my recent projects showcasing web development, UI/UX design, and creative solutions

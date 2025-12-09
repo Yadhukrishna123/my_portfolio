@@ -1,6 +1,6 @@
 import React from 'react'
 import { FaReact, FaNode, FaAws, FaGithub, FaLinkedin, FaTwitter, FaEnvelope, FaPhone, FaMapMarkerAlt, FaCode, FaLaptopCode, FaRocket } from 'react-icons/fa';
-import { SiNextdotjs, SiTailwindcss, SiMongodb, SiPostgresql } from 'react-icons/si';
+import { SiNextdotjs, SiTailwindcss, SiMongodb, SiPostgresql, SiRedux } from 'react-icons/si';
 import { IoLogoJavascript } from "react-icons/io5";
 import { FaBootstrap } from "react-icons/fa6";
 
@@ -19,7 +19,8 @@ const About = () => {
         { name: 'Tailwind CSS', icon: <SiTailwindcss />, color: 'text-cyan-400' },
         { name: 'MongoDB', icon: <SiMongodb />, color: 'text-green-500' },
         { name: 'Java script', icon: <IoLogoJavascript />, color: 'text-yellow-500' },
-                { name: 'Bootstrap', icon: <FaBootstrap />, color: 'text-blue-500' },
+        { name: 'Bootstrap', icon: <FaBootstrap />, color: 'text-blue-500' },
+        { name: 'Redux', icon: <SiRedux />, color: 'text-blue-500' },
 
 
     ];
